@@ -1,4 +1,7 @@
 ![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/qwqw2271722/fishing-game-makefun/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/qwqw2271722/fishing-game-makefun/reward.svg)
+[Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 # PIXEL POND — Dusk Fishing
 
