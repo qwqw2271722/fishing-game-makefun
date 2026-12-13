@@ -1,3 +1,5 @@
+![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
+
 # PIXEL POND — Dusk Fishing
 
 A single-file, offline, fine-pixel-art fishing game made for the make.fun "Make the best fishing game" bounty.
